@@ -1,2 +1,2 @@
 # Welcome to the hivemq-cli wiki!
-Documentation is hosted under: `https://hivemq.github.io/hivemq-cli/`
+Documentation is hosted under: [hivemq.github.io/hivemq-cli/](https://hivemq.github.io/hivemq-cli/)
